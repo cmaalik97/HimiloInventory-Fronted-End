@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --himilo-950: #22070c;
+  --himilo-900: #3a0e16;
+  --himilo-500: #933a3a;
+  --sky: #2f9bde;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply font-body text-himilo-950 bg-[#faf7f6] antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display uppercase tracking-wide;
+}
+
+.lot-code {
+  @apply font-mono tracking-tight;
+}
+
+/* visible keyboard focus, everywhere */
+:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8c3c3;
+  border-radius: 8px;
+}
+
+/* ---------------------------------------------------------------------
+   Dark mode. Toggled by adding/removing the `dark` class on <html>
+   (see src/context/ThemeContext.jsx). These rules target the exact
+   utility classes already used throughout the app, so every existing
+   page picks up dark mode automatically without per-file edits.
+   --------------------------------------------------------------------- */
+.dark {
+  color-scheme: dark;
+}
+.dark body {
+  @apply bg-himilo-950 text-white/90;
+}
+.dark .bg-\[\#faf7f6\] {
+  @apply bg-himilo-950;
+}
+.dark .bg-white {
+  @apply bg-himilo-900;
+}
+.dark .text-himilo-950 {
+  @apply text-white;
+}
+.dark .text-himilo-950\/60 {
+  @apply text-white/55;
+}
+.dark .text-himilo-950\/55 {
+  @apply text-white/50;
+}
+.dark .text-himilo-950\/50 {
+  @apply text-white/45;
+}
+.dark .text-himilo-950\/45 {
+  @apply text-white/40;
+}
+.dark .text-himilo-950\/40 {
+  @apply text-white/35;
+}
+.dark .text-himilo-950\/30 {
+  @apply text-white/30;
+}
+.dark .text-himilo-950\/25 {
+  @apply text-white/25;
+}
+.dark .text-himilo-950\/20 {
+  @apply text-white/20;
+}
+.dark .border-himilo-950\/20 {
+  @apply border-white/15;
+}
+.dark .border-himilo-950\/15 {
+  @apply border-white/15;
+}
+.dark .border-himilo-950\/10 {
+  @apply border-white/10;
+}
+.dark .border-himilo-950\/5 {
+  @apply border-white/10;
+}
+.dark .bg-himilo-950\/\[0\.02\] {
+  @apply bg-white/5;
+}
+.dark .bg-himilo-950\/\[0\.04\] {
+  @apply bg-white/5;
+}
+.dark .bg-himilo-950\/\[0\.05\] {
+  @apply bg-white/[0.07];
+}
+.dark .bg-himilo-950\/\[0\.06\] {
+  @apply bg-white/[0.09];
+}
+.dark .shadow-card {
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3), 0 4px 16px rgba(0,0,0,0.25);
+}
